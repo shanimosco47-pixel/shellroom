@@ -1,0 +1,2 @@
+pinned: v2.64.0 (9e8b0cb0b09059f2fd4505e57ab4e00c8be1cef6)
+source: https://github.com/K-Dense-AI/scientific-agent-skills
